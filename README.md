@@ -1,4 +1,4 @@
-# 🚀 Portfólio Profissional - Faculdade de ADS (SENAI)
+# Portfólio Profissional - Faculdade de ADS (SENAI)
 
 Este projeto é um portfólio pessoal desenvolvido como parte das atividades práticas da faculdade de **Análise e Desenvolvimento de Sistemas do SENAI**, sob orientação do **Professor Gabriel**. O objetivo é aprender novas habilidades em Front-End, organização de layout e apresentação de projetos acadêmicos e profissionais.
 
@@ -26,7 +26,7 @@ O layout foi planejado para ser intuitivo e direto, dividido em seções estrat�
 
 ---
 
-## 🎨 Diferenciais do Design
+## Diferenciais do Design
 
 * **Dark Mode**: Esquema de cores focado no conforto visual (`#0d1117`).
 * **Identidade Visual**: Uso de roxo vibrante (`#8a00c4`) para destaque e ícones temáticos para cada instituição.
